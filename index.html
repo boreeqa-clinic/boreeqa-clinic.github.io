@@ -23,7 +23,16 @@
 <body>
   <img src="icon-512.png" alt="عيادة د. عماد بريقع">
   <h1>عيادة د. عماد بريقع</h1>
-  <p>نظام إدارة العيادة</p>
+  <p>جاري فتح التطبيق…</p>
   <a class="btn" href="https://script.google.com/macros/s/AKfycbyH9VVQgMjVIEBPPO_0ZDGwY8WRcxWIiPURuo_rHRdgCWcqWZhppvar0ALnpSlmNQeh8g/exec">افتح التطبيق</a>
+<script>
+(function(){
+  var APP = "https://script.google.com/macros/s/AKfycbyH9VVQgMjVIEBPPO_0ZDGwY8WRcxWIiPURuo_rHRdgCWcqWZhppvar0ALnpSlmNQeh8g/exec";
+  // Launched from the home-screen icon (standalone): redirect almost immediately.
+  // Opened in Safari (e.g. while adding the icon): wait so the share sheet can be used.
+  var delay = (window.navigator.standalone === true) ? 400 : 12000;
+  setTimeout(function(){ location.replace(APP); }, delay);
+})();
+</script>
 </body>
 </html>
